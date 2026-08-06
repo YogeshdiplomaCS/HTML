@@ -25,7 +25,6 @@ function view(){
 
   localStorage.setItem("unm", unm);
 
-  // ✅ Check if username exists
   if (!admin.hasOwnProperty(unm)) {
     alert("invalid username");
     return false;
@@ -33,7 +32,6 @@ function view(){
     alert("admin username!!!");
   }
 
-  // ✅ Check if password matches username
   if (psd !== admin[unm]) {
     alert("invalid password");
     return false;
@@ -41,7 +39,7 @@ function view(){
     alert("admin password!!!");
   }
 
-  return true; // allow form submission if both are correct
+  return true;
 }
 </script>
 </head>
