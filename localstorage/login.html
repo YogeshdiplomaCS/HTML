@@ -1,0 +1,74 @@
+<html>
+<head>
+<title>welcome to Github</title>
+<style>
+.coloring {
+  background:#F1F2A3;
+  color:ORANGE;
+}
+.tb {
+  color:red;
+}
+</style>
+<script>
+function view(){
+
+  const admin = {
+    yogesh: "yogesh@123",
+    santosh: "santosh@123",
+    bharath: "bharath@123",
+    thejas: "thejas@123"
+  };
+
+  var unm = document.getElementById("user").value;
+  var psd = document.getElementById("pass").value;
+
+  localStorage.setItem("unm", unm);
+
+  // ✅ Check if username exists
+  if (!admin.hasOwnProperty(unm)) {
+    alert("invalid username");
+    return false;
+  } else {
+    alert("admin username!!!");
+  }
+
+  // ✅ Check if password matches username
+  if (psd !== admin[unm]) {
+    alert("invalid password");
+    return false;
+  } else {
+    alert("admin password!!!");
+  }
+
+  return true; // allow form submission if both are correct
+}
+</script>
+</head>
+<center>
+<form action="see.html" onsubmit="return view()">
+<body class="coloring">
+<h1>Login to Github</h1>
+<table border="5" cellspacing=0 cellpadding=0 >
+
+<tr>
+<td><label>Username : </label></td>
+<td><input type="text" id="user" name="user"></td>
+</tr>
+
+<tr>
+<td><label>Password : </label></td>
+<td><input type="text" id="pass" name="pass"></td>
+</tr>
+
+<tr>
+<td colspan="2" align="center">
+<input type="submit" value="submit">
+</td>
+</tr>
+
+</table>
+</form>
+</center>
+</body>
+</html>
