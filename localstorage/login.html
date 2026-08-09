@@ -13,33 +13,26 @@
 <script>
 function view(){
 
-  const admin = {
-    yogesh: "yogesh@123",
-    santosh: "santosh@123",
-    bharath: "bharath@123",
-    thejas: "thejas@123"
-  };
+  var curu="yogesh";
+  var curp="yogesh123";
 
   var unm = document.getElementById("user").value;
+
+  if(unm !== curu){
+    alert("Invalid username!!!");
+    return false;
+    event.preventDefault();
+  }
+  
   var psd = document.getElementById("pass").value;
 
+  if(psd !== curp){
+    alert("Invalid password!!!");
+    return false;
+    event.preventDefault();
+  }
+
   localStorage.setItem("unm", unm);
-
-  if (!admin.hasOwnProperty(unm)) {
-    alert("invalid username");
-    return false;
-  } else {
-    alert("admin username!!!");
-  }
-
-  if (psd !== admin[unm]) {
-    alert("invalid password");
-    return false;
-  } else {
-    alert("admin password!!!");
-  }
-
-  return true;
 }
 </script>
 </head>
