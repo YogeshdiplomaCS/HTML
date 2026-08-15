@@ -1,0 +1,19 @@
+<html>
+<head>
+<script>
+
+function test(){
+
+	var unm = localStorage.getItem("na");
+	document.getElementById("ext").innerHTML = "The Details entered by the user<br />"
+	document.getElementById("ext").innerHTML += "<br>"+"The Username is: <b>"+ unm +"</b>"
+
+}
+
+</script>
+<body onload="test()">
+<p id="ext">
+</p>
+</body>
+</head>
+</html>
